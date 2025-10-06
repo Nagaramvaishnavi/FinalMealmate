@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Buddy</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to Meal Buddy!</h1>
+        <p>Delicious meals delivered to your doorstep, fast and fresh.</p>
+        <div class="hero-buttons">
+            <a class="btn" href="open_signup">SIGN UP</a>
+            <a class="btn btn-secondary" href="open_signin">SIGN IN</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Why Choose Meal Buddy?</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="{% static 'images/fresh_food.png' %}" alt="Fresh Food">
+                <h3>Fresh & Healthy</h3>
+                <p>Get meals made from the freshest ingredients delivered fast.</p>
+            </div>
+            <div class="card">
+                <img src="{% static 'images/fast_delivery.png' %}" alt="Fast Delivery">
+                <h3>Fast Delivery</h3>
+                <p>Hot meals delivered to your door in record time.</p>
+            </div>
+            <div class="card">
+                <img src="{% static 'images/variety.png' %}" alt="Variety">
+                <h3>Variety of Cuisines</h3>
+                <p>Choose from a wide range of cuisines from around the world.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

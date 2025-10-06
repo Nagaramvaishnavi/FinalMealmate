@@ -1,0 +1,174 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif; /* Standard font */
+    margin: 0;
+    padding: 0;
+    background-color: #94e6ec; /* Light cyan background */
+    color: #0b0eea; /* Deep blue text */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* Full viewport height */
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #0b0eea;
+    text-align: center;
+    margin: 1rem 0;
+}
+
+/* Paragraphs */
+p {
+    max-width: 600px;
+    text-align: center;
+    line-height: 1.6;
+    margin: 0.5rem 1rem;
+    color: #b9b9c2;
+}
+
+/* Buttons */
+button {
+    background-color: #0b0eea;
+    color: #fff;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    margin: 0.5rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #050db1;
+    transform: scale(1.05);
+}
+
+/* Links */
+a {
+    color: #0b0eea;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #050db1;
+    text-decoration: underline;
+}
+
+/* Cards */
+.card {
+    background-color: #ffffff; /* White card */
+    padding: 1.5rem;
+    margin: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #ff9a8b, #ff6a88); /* appetizing gradient */
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Hero Buttons */
+.hero-buttons .btn {
+    background-color: #fff;
+    color: #ff6a88;
+    padding: 0.8rem 2rem;
+    margin: 0.5rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.hero-buttons .btn:hover {
+    background-color: #ffe6e6;
+    color: #ff3a5c;
+}
+
+/* Features Section */
+.features {
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.features h2 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #ff6a88;
+}
+
+/* Cards inside Features */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.card img {
+    width: 80px;
+    margin-bottom: 1rem;
+}
+
+.card h3 {
+    color: #ff6a88;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.cart-header {
+    text-align: center;
+    background-color: #ff7043;
+    color: #fff;
+    padding: 1.5rem 0;
+    margin-bottom: 2rem;
+}
+
+.cart-section {
+    width: 90%;
+    margin: 0 auto;
+    background-color: #fff8f2;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.footer {
+    width: 100%;
+    background-color: #ff6a88;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
